@@ -1,0 +1,23 @@
+# Sample hospital labels for synthetic data; no patient information.
+Palestine Medical Complex
+Al Makassed Hospital
+Augusta Victoria Hospital
+St Joseph Hospital
+Rafidia Surgical Hospital
+Al Najah National University Hospital
+Al Ittihad Hospital
+Al Istishari Arab Hospital
+Al Ahli Hospital
+Princess Alia Hospital
+Beit Jala Governmental Hospital
+Holy Family Hospital
+Arab Care Hospital
+Jenin Governmental Hospital
+Thabet Thabet Governmental Hospital
+Darwish Nazzal Governmental Hospital
+Turkish Hospital Tubas
+Salfit Governmental Hospital
+Qalqilya Governmental Hospital
+St John Eye Hospital
+Al Hilal Hospital
+Al Amal Hospital

@@ -1,0 +1,129 @@
+# One surname per line; spaces are part of a surname.
+Abu Rukab
+Abbas
+Abdallah
+Abdelhadi
+Abdelrahman
+Abu Aisha
+Abu Daher
+Abu Diab
+Abu Eisheh
+Abu Ghosh
+Abu Hamad
+Abu Khalil
+Abu Laban
+Abu Nada
+Abu Nasser
+Abu Omar
+Abu Saleh
+Abu Shams
+Abu Sneineh
+Abu Zaid
+Adawi
+Afifi
+Ajlouni
+Alami
+Aloul
+Amro
+Anabtawi
+Arafat
+Arouri
+Asfour
+Ashour
+Assaf
+Atallah
+Awad
+Awadallah
+Awartani
+Ayyad
+Ayyash
+Aziz
+Badawi
+Barakat
+Barghouti
+Basha
+Batrawi
+Bishara
+Budeiri
+Dajani
+Daraghmeh
+Darwish
+Diab
+Dweikat
+Erekat
+Fakhoury
+Faraj
+Fares
+Farraj
+Fayyad
+Ghanem
+Ghannam
+Haddad
+Hamad
+Hamdan
+Hamid
+Hammami
+Harb
+Hasan
+Hashlamoun
+Hawash
+Hijazi
+Husseini
+Ibrahim
+Issa
+Jaber
+Jabari
+Jadallah
+Jarrar
+Joudeh
+Kanaan
+Karam
+Karmi
+Khader
+Khalaf
+Khalil
+Khatib
+Khoury
+Kiswani
+Kurdi
+Lafi
+Madani
+Makhlouf
+Mansour
+Maslamani
+Masri
+Mikdadi
+Moghrabi
+Murad
+Mustafa
+Nabulsi
+Najjar
+Nasser
+Natsheh
+Nazzal
+Odeh
+Othman
+Qadri
+Qasem
+Qawasmeh
+Qudsieh
+Rimawi
+Sabri
+Safi
+Said
+Salameh
+Samhouri
+Shaheen
+Shalabi
+Shawa
+Suleiman
+Tamimi
+Tarazi
+Tibi
+Touqan
+Turk
+Yaghi
+Younis
+Zahran
+Zaitoun
+Zayed
