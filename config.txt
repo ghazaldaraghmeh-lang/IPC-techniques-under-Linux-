@@ -1,0 +1,51 @@
+# Number of registration counters (employees) [counters]
+NUM_COUNTERS=3
+
+# Minimum and maximum time between family arrivals [seconds]
+ARRIVAL_INTERVAL_MIN_SEC=1
+ARRIVAL_INTERVAL_MAX_SEC=5
+
+# Minimum and maximum number of babies per family [babies]
+BABIES_PER_FAMILY_MIN=1
+BABIES_PER_FAMILY_MAX=4
+
+# Maximum waiting time before a family leaves unhappy [seconds]
+MAX_WAIT_BEFORE_SERVICE_SEC=15
+
+# Minimum and maximum employee rest duration after serving a family [seconds]
+EMPLOYEE_REST_MIN_SEC=1
+EMPLOYEE_REST_MAX_SEC=5
+
+# Maximum simulation runtime [seconds]
+MAX_RUNTIME_SEC=240
+
+# Maximum total registered babies before stopping the simulation [babies]
+REGISTERED_BABIES_THRESHOLD=70
+
+# Maximum unhappy families before stopping the simulation [families]
+UNHAPPY_FAMILIES_THRESHOLD=10
+
+# Maximum registered babies per counter before stopping the simulation [babies]
+COUNTER_REGISTERED_BABIES_THRESHOLD=25
+
+# Minimum and maximum processing delay per baby [seconds]
+PROCESSING_PER_BABY_MIN_SEC=2
+PROCESSING_PER_BABY_MAX_SEC=4
+
+# File containing male and female first names [file path]
+FIRST_NAMES_FILE=data/first_name.txt
+
+# File containing family last names [file path]
+LAST_NAMES_FILE=data/last_name.txt
+
+# File containing hospital names [file path]
+HOSPITALS_FILE=data/hospital.txt
+
+# Output report, written live while the simulation runs [file path]
+REGISTRATION_OUTPUT_FILE=output/newly_born.txt
+
+# Random seed [integer]
+RANDOM_SEED=0
+
+# GUI refresh interval [milliseconds]
+GUI_REFRESH_MS=100
