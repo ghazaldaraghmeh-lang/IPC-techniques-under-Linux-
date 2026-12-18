@@ -182,7 +182,6 @@ This project demonstrates practical applications of:
 - Building and monitoring a real-time simulation.
 
 ## Authors
-
----
+Project Team: [Ghazal Salah, Maisam Alawi, Waab Abu Rukab, Sadeel Hamouda ]
 
 **Civil Status Office Simulation – Parallel Birth Registration Using C and Linux IPC.**
